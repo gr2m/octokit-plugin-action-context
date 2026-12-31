@@ -25,7 +25,7 @@ Node
 
 </th><td>
 
-Install with `npm install @octokit/core octokit-plugin-action-context`. Optionally replace `@octokit/core` with a core-compatible module
+Install with `npm install @octokit/core octokit-plugin-action-context`. The plugin expects `@octokit/core` version 3 or later as a peer dependency. You can also use it with a core-compatible module.
 
 ```js
 const { Octokit } = require("@octokit/core");
